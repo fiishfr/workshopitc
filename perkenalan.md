@@ -14,21 +14,21 @@
 
 ## 1. Tentang Aku
 
-- **Nama lengkap:** rizal
-- **Nama panggilan:** rejul
-- **Kampus / Jurusan:** ...
-- **Angkatan:** ...
-- **Asal / domisili:** ...
+- **Nama lengkap:** Muhammad Luthfi Shofari
+- **Nama panggilan:** Luthfi
+- **Kampus / Jurusan:** Universitas Pembangunan Nasional "Veteran" Yogyakarta / Informatika
+- **Angkatan:** 2026
+- **Asal / domisili:** Temanggung / Yogyakarta
 
 ## 2. Akun
 
-- **Username GitHub:** ...
-- **Email yang dipakai di GitHub:** ...
-- **LinkedIn / Instagram (opsional):** ...
+- **Username GitHub:** fiishfr
+- **Email yang dipakai di GitHub:** fiishfr@gmail.com
+- **LinkedIn / Instagram (opsional):** linkedin.com/in/fiishfr / instagram.com/fii.shfr
 
 ## 3. Fun Fact Tentang Aku
 
-...
+Suka ngopi
 
 ---
 
@@ -36,9 +36,9 @@
 
 Centang saat sudah berhasil mencobanya.
 
-- [ ] `git config` — nama dan email sudah diatur
-- [ ] `git init` — folder jadi repository
-- [ ] `git status` — bisa membaca statusnya
+- [x] `git config` — nama dan email sudah diatur
+- [x] `git init` — folder jadi repository
+- [x] `git status` — bisa membaca statusnya
 - [ ] `git add` + `git commit` — commit pertamaku (file ini!)
 - [ ] `git revert` — berhasil membatalkan satu commit
 - [ ] `git branch` / `git checkout -b` — punya cabang sendiri
